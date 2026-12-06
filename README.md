@@ -114,7 +114,7 @@ Apart from the beetle experiment, the data are observational, so those results d
 
 ## Files Structure
 
-- **`categorical_data_analysis.Rmd`**: Implementation, evaluation and analysis.
+- **`categorical_data_analysis.R`**: Implementation, evaluation and analysis, with the task structure kept as comments.
 - **`data/`**
   - **`beetles.csv`**, **`attitudes.csv`**, **`death_penalty.csv`**, **`pneumoconiosis.csv`**, **`wheeze.csv`**: The five data sets.
 - **`figures/`**: The figures shown in this README.
@@ -132,11 +132,11 @@ cd Unimelb_MAST90139_Categorical_Data_Analysis
 2. Install the required R packages.
 
 ```bash
-Rscript -e 'install.packages(c("MASS", "nnet", "geepack", "rmarkdown"), repos = "https://cloud.r-project.org")'
+Rscript -e 'install.packages(c("MASS", "nnet", "geepack"), repos = "https://cloud.r-project.org")'
 ```
 
-3. Knit the R Markdown file in RStudio or using the command line.
+3. Run the R script in RStudio or using the command line.
 
 ```bash
-Rscript -e 'rmarkdown::render("categorical_data_analysis.Rmd")'
+Rscript categorical_data_analysis.R
 ```
